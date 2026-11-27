@@ -1,0 +1,573 @@
+{
+  "format": "Instrument Forge starter upload worksheet",
+  "sample_rate": 44100,
+  "samples": [
+    {
+      "file": "Soft Keys/Soft_Keys_C3.wav",
+      "instrument": "Soft Keys",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "96300189199842"
+    },
+    {
+      "file": "Soft Keys/Soft_Keys_C4.wav",
+      "instrument": "Soft Keys",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "88814927062926"
+    },
+    {
+      "file": "Soft Keys/Soft_Keys_C5.wav",
+      "instrument": "Soft Keys",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "122301526024918"
+    },
+    {
+      "file": "Round Bass/Round_Bass_C2.wav",
+      "instrument": "Round Bass",
+      "root_midi": 36,
+      "low_midi": 21,
+      "high_midi": 41,
+      "loop": false,
+      "roblox_audio_id": "96924669481341"
+    },
+    {
+      "file": "Round Bass/Round_Bass_C3.wav",
+      "instrument": "Round Bass",
+      "root_midi": 48,
+      "low_midi": 42,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "96075391079887"
+    },
+    {
+      "file": "Bright Pluck/Bright_Pluck_C4.wav",
+      "instrument": "Bright Pluck",
+      "root_midi": 60,
+      "low_midi": 21,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "99941205439168"
+    },
+    {
+      "file": "Bright Pluck/Bright_Pluck_C5.wav",
+      "instrument": "Bright Pluck",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "101008576303958"
+    },
+    {
+      "file": "Glass Bell/Glass_Bell_C3.wav",
+      "instrument": "Glass Bell",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 59,
+      "loop": false,
+      "roblox_audio_id": "131663299066355"
+    },
+    {
+      "file": "Glass Bell/Glass_Bell_C5.wav",
+      "instrument": "Glass Bell",
+      "root_midi": 72,
+      "low_midi": 60,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "107802886241700"
+    },
+    {
+      "file": "Drum Kit/Kick.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 36,
+      "low_midi": 36,
+      "high_midi": 36,
+      "loop": false,
+      "roblox_audio_id": "129414901069677"
+    },
+    {
+      "file": "Drum Kit/Snare.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 38,
+      "low_midi": 38,
+      "high_midi": 38,
+      "loop": false,
+      "roblox_audio_id": "139697196770564"
+    },
+    {
+      "file": "Drum Kit/Closed_Hat.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 42,
+      "low_midi": 42,
+      "high_midi": 42,
+      "loop": false,
+      "roblox_audio_id": "117617981626359"
+    },
+    {
+      "file": "Drum Kit/Open_Hat.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 46,
+      "low_midi": 46,
+      "high_midi": 46,
+      "loop": false,
+      "roblox_audio_id": "92478416953217"
+    },
+    {
+      "file": "Drum Kit/Clap.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 39,
+      "low_midi": 39,
+      "high_midi": 39,
+      "loop": false,
+      "roblox_audio_id": "106931068879533"
+    },
+    {
+      "file": "Drum Kit/Low_Tom.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 45,
+      "low_midi": 45,
+      "high_midi": 45,
+      "loop": false,
+      "roblox_audio_id": "80245694804854"
+    },
+    {
+      "file": "Drum Kit/High_Tom.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 50,
+      "low_midi": 50,
+      "high_midi": 50,
+      "loop": false,
+      "roblox_audio_id": "73553587652685"
+    },
+    {
+      "file": "Drum Kit/Shaker.wav",
+      "instrument": "Drum Kit",
+      "root_midi": 70,
+      "low_midi": 70,
+      "high_midi": 70,
+      "loop": false,
+      "roblox_audio_id": "112436872217510"
+    },
+    {
+      "file": "Warm Organ/Warm_Organ_C3.wav",
+      "instrument": "Warm Organ",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "116530002043716"
+    },
+    {
+      "file": "Warm Organ/Warm_Organ_C4.wav",
+      "instrument": "Warm Organ",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "92226660655072"
+    },
+    {
+      "file": "Warm Organ/Warm_Organ_C5.wav",
+      "instrument": "Warm Organ",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "136215983587812"
+    },
+    {
+      "file": "Airy Pad/Airy_Pad_C3.wav",
+      "instrument": "Airy Pad",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "80580875370345"
+    },
+    {
+      "file": "Airy Pad/Airy_Pad_C4.wav",
+      "instrument": "Airy Pad",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "71831094460642"
+    },
+    {
+      "file": "Airy Pad/Airy_Pad_C5.wav",
+      "instrument": "Airy Pad",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "79548660118405"
+    },
+    {
+      "file": "Retro Lead/Retro_Lead_C3.wav",
+      "instrument": "Retro Lead",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "103477282536634"
+    },
+    {
+      "file": "Retro Lead/Retro_Lead_C4.wav",
+      "instrument": "Retro Lead",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "74289910870922"
+    },
+    {
+      "file": "Retro Lead/Retro_Lead_C5.wav",
+      "instrument": "Retro Lead",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "70664909746923"
+    },
+    {
+      "file": "Music Box/Music_Box_C3.wav",
+      "instrument": "Music Box",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "75958764999938"
+    },
+    {
+      "file": "Music Box/Music_Box_C4.wav",
+      "instrument": "Music Box",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "134440229526199"
+    },
+    {
+      "file": "Music Box/Music_Box_C5.wav",
+      "instrument": "Music Box",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "135981601111209"
+    },
+    {
+      "file": "Marimba/Marimba_C3.wav",
+      "instrument": "Marimba",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "85627339784091"
+    },
+    {
+      "file": "Marimba/Marimba_C4.wav",
+      "instrument": "Marimba",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "117307288720874"
+    },
+    {
+      "file": "Marimba/Marimba_C5.wav",
+      "instrument": "Marimba",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "75314431633725"
+    },
+    {
+      "file": "Chiptune/Chiptune_C3.wav",
+      "instrument": "Chiptune",
+      "root_midi": 48,
+      "low_midi": 21,
+      "high_midi": 53,
+      "loop": false,
+      "roblox_audio_id": "71316001322828"
+    },
+    {
+      "file": "Chiptune/Chiptune_C4.wav",
+      "instrument": "Chiptune",
+      "root_midi": 60,
+      "low_midi": 54,
+      "high_midi": 65,
+      "loop": false,
+      "roblox_audio_id": "126240770764595"
+    },
+    {
+      "file": "Chiptune/Chiptune_C5.wav",
+      "instrument": "Chiptune",
+      "root_midi": 72,
+      "low_midi": 66,
+      "high_midi": 108,
+      "loop": false,
+      "roblox_audio_id": "95824346575619"
+    },
+    {
+      "file": "Alternate Drums/Deep_808_Kick.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 36,
+      "low_midi": 36,
+      "high_midi": 36,
+      "loop": false,
+      "roblox_audio_id": "94723539670248"
+    },
+    {
+      "file": "Alternate Drums/Electronic_Snare.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 38,
+      "low_midi": 38,
+      "high_midi": 38,
+      "loop": false,
+      "roblox_audio_id": "88761585462898"
+    },
+    {
+      "file": "Alternate Drums/Rim_Click.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 37,
+      "low_midi": 37,
+      "high_midi": 37,
+      "loop": false,
+      "roblox_audio_id": "131456707270890"
+    },
+    {
+      "file": "Alternate Drums/Cowbell.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 56,
+      "low_midi": 56,
+      "high_midi": 56,
+      "loop": false,
+      "roblox_audio_id": "131958296605379"
+    },
+    {
+      "file": "Alternate Drums/Tambourine.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 54,
+      "low_midi": 54,
+      "high_midi": 54,
+      "loop": false,
+      "roblox_audio_id": "128961207797567"
+    },
+    {
+      "file": "Alternate Drums/Soft_Kick.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 36,
+      "low_midi": 36,
+      "high_midi": 36,
+      "loop": false,
+      "roblox_audio_id": "127587200072854"
+    },
+    {
+      "file": "Alternate Drums/Hand_Percussion.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 64,
+      "low_midi": 64,
+      "high_midi": 64,
+      "loop": false,
+      "roblox_audio_id": "93941308852782"
+    },
+    {
+      "file": "Alternate Drums/Metal_Hit.wav",
+      "instrument": "Alternate Drums",
+      "root_midi": 51,
+      "low_midi": 51,
+      "high_midi": 51,
+      "loop": false,
+      "roblox_audio_id": "111738820295818"
+    },
+    {
+      "file": "FX/Coin_Pickup.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "97429610572123"
+    },
+    {
+      "file": "FX/Power_Up.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "138455003820067"
+    },
+    {
+      "file": "FX/Power_Down.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "107192290308201"
+    },
+    {
+      "file": "FX/Laser_Zap.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "85858441958099"
+    },
+    {
+      "file": "FX/Bubble_Pop.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "90005170161430"
+    },
+    {
+      "file": "FX/Teleport.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "134986383996961"
+    },
+    {
+      "file": "FX/Magic_Sparkle.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "120214050697813"
+    },
+    {
+      "file": "FX/Success_Chime.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "99465753537158"
+    },
+    {
+      "file": "FX/Checkpoint.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "119701548927069"
+    },
+    {
+      "file": "FX/Error_Blip.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "139029715502664"
+    },
+    {
+      "file": "FX/UI_Click.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "103040596571525"
+    },
+    {
+      "file": "FX/UI_Hover.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "101207087670112"
+    },
+    {
+      "file": "FX/Whoosh.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "76734838510656"
+    },
+    {
+      "file": "FX/Riser.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "124697758995204"
+    },
+    {
+      "file": "FX/Impact.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "89511467292216"
+    },
+    {
+      "file": "FX/Robot_Chatter.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "137781558382385"
+    },
+    {
+      "file": "FX/Space_Ambience.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "95134857455073"
+    },
+    {
+      "file": "FX/Wind_Ambience.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "101209469977806"
+    },
+    {
+      "file": "FX/Heartbeat.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "117696827749609"
+    },
+    {
+      "file": "FX/Digital_Glitch.wav",
+      "instrument": "FX",
+      "root_midi": 60,
+      "low_midi": 60,
+      "high_midi": 60,
+      "loop": false,
+      "roblox_audio_id": "76363939908293"
+    }
+  ]
+}

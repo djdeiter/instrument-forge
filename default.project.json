@@ -1,0 +1,30 @@
+{
+  "name": "InstrumentForge",
+  "tree": {
+    "$className": "Folder",
+    "Main": {
+      "$path": "src/Plugin/Main.server.luau"
+    },
+    "Core": {
+      "$path": "src/Shared/Core.luau"
+    },
+    "Engine": {
+      "$path": "src/Runtime/Engine.luau"
+    },
+    "Client": {
+      "$path": "src/Runtime/Client.client.luau"
+    },
+    "NetworkGuard": {
+      "$path": "src/Shared/NetworkGuard.luau"
+    },
+    "Server": {
+      "$path": "src/Runtime/Server.server.luau"
+    },
+    "InputController": {
+      "$path": "src/Runtime/InputController.luau"
+    },
+    "StarterPresets": {
+      "$path": "src/Shared/StarterPresets.luau"
+    }
+  }
+}
